@@ -24,7 +24,7 @@ main,
 footer,
 header,
 aside {
-  max-width: auto;
+  max-width: 2000px;
   margin: 0 auto;
 }
 
