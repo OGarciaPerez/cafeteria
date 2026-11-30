@@ -4,8 +4,8 @@ Página web de una cafetería ficticia, hecha como ejercicio para practicar HTML
 
 Elegí este proyecto porque una página de cafetería reúne casi todas las etiquetas básicas que necesito aprender.
 
-![Captura de la página de la cafetería](imagenes/imagenREADME3.png)
-![Captura de la página de la cafetería responsive](imagenes/imagenREADME4.png)
+![Captura de la página de la cafetería](imagenes/imagenREADME5.png)
+![Captura de la página de la cafetería responsive](imagenes/imagenREADME6.png)
 
 ## Qué practica este proyecto
 
@@ -26,15 +26,19 @@ Elegí este proyecto porque una página de cafetería reúne casi todas las etiq
 ### JavaScript
 
 - Conexión de un archivo `script.js` con `<script>`
-- Primeros pasos: `console.log`, variables con `const`, textos y números
+- Variables (`const` y `let`), textos y números
+- Operaciones y condiciones (`if` / `else`) en una calculadora de pedido con gastos de envío
+- Primer contacto con el DOM: `getElementById` y `textContent` para mostrar el total en la página
 
 ## Cómo verlo
 
 Descarga el repositorio y abre `index.html` en tu navegador.
 
+El total de un pedido de ejemplo se calcula en `script.js` y se muestra en la sección Carta. Para probar otros valores, cambia `precio` y `unidades` en ese archivo y recarga la página.
+
 ## Estado
 
-HTML semántico y CSS completo: modelo de caja, Flexbox, Grid, variables, tema oscuro y diseño adaptable a móvil. Dando los primeros pasos con JavaScript.
+HTML semántico y CSS completo: modelo de caja, Flexbox, Grid, variables, tema oscuro y diseño adaptable a móvil. Primeros pasos con JavaScript: variables, condiciones y cambio de contenido en la página. Próximo paso: eventos (un botón que calcule el total).
 
 ---
 
