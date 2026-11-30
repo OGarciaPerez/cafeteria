@@ -23,13 +23,18 @@ Elegí este proyecto porque una página de cafetería reúne casi todas las etiq
 - Variables CSS (`:root` y `var()`) para colores y espaciado
 - Diseño responsive con `@media`
 
+### JavaScript
+
+- Conexión de un archivo `script.js` con `<script>`
+- Primeros pasos: `console.log`, variables con `const`, textos y números
+
 ## Cómo verlo
 
 Descarga el repositorio y abre `index.html` en tu navegador.
 
 ## Estado
 
-HTML semántico y CSS: modelo de caja, Flexbox (menú), Grid (distribución del contenido), variables CSS, tema oscuro y diseño adaptable a móvil con media queries. Próximo paso: JavaScript.
+HTML semántico y CSS completo: modelo de caja, Flexbox, Grid, variables, tema oscuro y diseño adaptable a móvil. Dando los primeros pasos con JavaScript.
 
 ---
 
