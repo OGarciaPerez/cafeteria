@@ -24,7 +24,7 @@ main,
 footer,
 header,
 aside {
-  max-width: 800px;
+  max-width: auto;
   margin: 0 auto;
 }
 
@@ -72,4 +72,13 @@ main {
 
 footer a {
   color: var(--color-texto);
+}
+
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  #resenas {
+    grid-column: span 1;
+  }
 }
