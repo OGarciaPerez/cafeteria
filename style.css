@@ -2,6 +2,13 @@
   box-sizing: border-box;
 }
 
+:root {
+  --color-texto: #f2f2f2;
+  --color-fondo: #1a1a1a;
+  --espaciado: 20px;
+  --color-borde: #383838;
+}
+
 body {
   font-family: sans-serif;
   background-color: var(--color-fondo);
@@ -22,7 +29,7 @@ aside {
 }
 
 section {
-  border: 1px solid var(--color-texto);
+  border: 1px solid var(--color-borde);
   padding: var(--espaciado);
 }
 
@@ -43,6 +50,7 @@ nav a {
   text-decoration: none;
   transition: 0.2s;
   border-radius: 5px;
+  color: var(--color-texto);
 }
 
 nav a:hover,
@@ -62,8 +70,6 @@ main {
   grid-column: span 2;
 }
 
-:root {
-  --color-texto: #1a1a1a;
-  --color-fondo: #f2f2f2;
-  --espaciado: 20px;
+footer a {
+  color: var(--color-texto);
 }
