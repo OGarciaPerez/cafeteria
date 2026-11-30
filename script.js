@@ -20,3 +20,8 @@ if (total >= 10) {
 const totalFinal = gastos + total;
 
 console.log("Precio total del pedido: " + totalFinal + " euros.");
+
+const parrafo = document.getElementById("resultado");
+console.log(parrafo);
+
+parrafo.textContent = "Total del pedido: " + totalFinal + " euros.";
