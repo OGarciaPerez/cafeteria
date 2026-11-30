@@ -1,14 +1,22 @@
 const producto = "Café";
 const precio = 3;
-const unidades = 3;
+const unidades = 4;
 
 const total = precio * unidades;
 console.log(
   "Pedido: " + unidades + " " + producto + ", total: " + total + " euros.",
 );
 
-if (total > 10) {
-  console.log("Gastos de envío gratuitos al superar los 10 euros.");
+let gastos;
+
+if (total >= 10) {
+  gastos = 0;
+  console.log("Gastos de envío gratuitos a partir de los 10 euros.");
 } else {
+  gastos = 2;
   console.log("Gastos de envío: 2 euros.");
 }
+
+const totalFinal = gastos + total;
+
+console.log("Precio total del pedido: " + totalFinal + " euros.");
