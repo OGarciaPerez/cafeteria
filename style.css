@@ -82,3 +82,7 @@ footer a {
     grid-column: span 1;
   }
 }
+
+.ocultar {
+  display: none;
+}

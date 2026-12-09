@@ -25,3 +25,10 @@ const parrafo = document.getElementById("resultado");
 console.log(parrafo);
 
 parrafo.textContent = "Total del pedido: " + totalFinal + " euros.";
+
+const boton = document.getElementById("ocultar-carta");
+boton.addEventListener("click", function () {
+  const listaBebidas = document.getElementById("lista-bebidas");
+  listaBebidas.classList.toggle("ocultar");
+});
+
